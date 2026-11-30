@@ -45,7 +45,7 @@
   <a href="https://github.com/hyrchen/mmwx-probe-theme-adapter">
     <img src="https://raw.githubusercontent.com/hyrchen/hyrchen/output/pin-mmwx-probe-theme-adapter.svg" alt="mmwx-probe-theme-adapter" width="49%" />
   </a>
-  <a href="https://github.com/hyrchen/SeedMeow">
-    <img src="https://raw.githubusercontent.com/hyrchen/hyrchen/output/pin-SeedMeow.svg" alt="SeedMeow" width="49%" />
+  <a href="https://github.com/hyrchen/VPSMeoW">
+    <img src="https://raw.githubusercontent.com/hyrchen/hyrchen/output/pin-VPSMeoW.svg" alt="VPSMeoW" width="49%" />
   </a>
 </p>
