@@ -28,9 +28,6 @@
   <a href="https://github.com/hyrchen/jnu-cli">
     <img src="https://raw.githubusercontent.com/hyrchen/hyrchen/output/pin-jnu-cli.svg" alt="jnu-cli" width="49%" />
   </a>
-  <a href="https://github.com/Ryrant/wenqu-chinese-learning-platform">
-    <img src="https://raw.githubusercontent.com/hyrchen/hyrchen/output/pin-wenqu-chinese-learning-platform.svg" alt="wenqu-chinese-learning-platform" width="49%" />
-  </a>
 </p>
 
 ### 🚀 活跃维护
