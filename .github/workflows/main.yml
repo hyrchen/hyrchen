@@ -90,6 +90,15 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
+      - name: Generate pin card (dicevote)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=hyrchen&repo=dicevote&show=issues_authored,issues_commented
+          path: dist/pin-dicevote.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
       - name: push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
