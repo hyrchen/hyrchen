@@ -42,4 +42,7 @@
   <a href="https://github.com/hyrchen/VPSMeoW">
     <img src="https://raw.githubusercontent.com/hyrchen/hyrchen/output/pin-VPSMeoW.svg" alt="VPSMeoW" width="49%" />
   </a>
+  <a href="https://github.com/hyrchen/dicevote">
+    <img src="https://raw.githubusercontent.com/hyrchen/hyrchen/output/pin-dicevote.svg" alt="dicevote" width="49%" />
+  </a>
 </p>
