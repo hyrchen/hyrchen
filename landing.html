@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>欢迎来到聊天妙妙屋</title>
+<script defer src="https://cdn.tailwindcss.com/3.4.17"></script>
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:#fff}
+body{font:400 16px/1.5 system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;color:#111827}
+main{height:100vh;height:100dvh;display:grid;place-items:center;text-align:center;padding:16px 12px}
+.content{display:flex;flex-direction:column;align-items:center}
+.panel{display:flex;flex-direction:column;align-items:center}
+.art{display:block;width:min(360px,82vw,38vh);height:auto;margin:0 auto clamp(10px,2.4vh,22px)}
+main h1{font-size:clamp(22px,min(7vw,4.2vh),34px);font-weight:600;line-height:1.35;letter-spacing:.02em}
+main p{margin:8px 0 16px;color:#6b7280;letter-spacing:.06em;font-size:clamp(14px,1.8vh,16px)}
+main button{font-family:inherit;font-size:17px;font-weight:600;color:#103443;background:#22ccee;border:0;border-radius:8px;width:min(224px,75vw);height:48px;cursor:pointer;transition:background-color .15s,transform .15s}
+main button:hover{background:#30d5f5}main button:focus-visible{outline:3px solid #08778d;outline-offset:4px}main button:active{transform:scale(.98);background:#19bfdf}
+.qr{margin-top:clamp(10px,2vh,18px);display:flex;flex-direction:column;align-items:center;gap:8px}
+.qr-card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:10px;box-shadow:0 4px 12px rgba(17,24,39,.06);line-height:0}
+#qr-code{width:132px;height:132px}
+#qr-code img,#qr-code canvas{display:block;width:132px!important;height:132px!important}
+.qr-cap{font-size:13px;line-height:1.4;color:#6b7280;letter-spacing:.05em}
+.qr-fail{display:flex;align-items:center;justify-content:center;width:100%;height:100%;padding:8px;font-size:12px;line-height:1.5;color:#6b7280;letter-spacing:0}
+@media(max-height:520px){
+  main{padding:8px 12px}
+  .content{flex-direction:row;gap:clamp(12px,4vw,36px)}
+  .art{width:min(32vw,38vh);margin:0}
+  main h1{font-size:clamp(18px,4vh,25px)}
+  main p{margin:4px 0 10px;font-size:13px}
+  main button{width:min(190px,58vw);height:40px;font-size:15px}
+  .qr{margin-top:8px;gap:5px}
+  .qr-card{padding:6px}
+  #qr-code,#qr-code img,#qr-code canvas{width:92px!important;height:92px!important}
+  .qr-cap{font-size:11px}
+}
+</style>
+<script>
+function redirectTo(url) {
+  try {
+    if (window.self !== window.top) {
+      window.parent.location.href = url;
+    } else {
+      window.location.href = url;
+    }
+  } catch (e) {
+    window.parent.location.href = url;
+  }
+}
+window.addEventListener('DOMContentLoaded', function () {
+  if (window.parent !== window) {
+    window.parent.postMessage({ type: 'iframe_ready', page: 'guest' }, '*');
+  }
+});
+</script>
+</head><body>
+<main><section class="content" aria-labelledby="welcome">
+<svg class="art" viewBox="0 -60 400 285" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<path id="star" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10"/>
+<g id="smile" stroke="#463d3a" stroke-width="3.2" stroke-linecap="round">
+<g stroke="none" fill="#463d3a"><ellipse cx="-25" cy="-4" rx="5.5" ry="7.5"/><ellipse cx="25" cy="-4" rx="5.5" ry="7.5"/><circle cx="-26" cy="-7" r="2" fill="white"/><circle cx="24" cy="-7" r="2" fill="white"/></g>
+<path d="M-10 5q5 8 10 0q5 8 10 0"/>
+<path d="M-3 1h6L0 4Z" fill="#463d3a" stroke-width="2"/>
+<g stroke="none" fill="#ffb6a7"><ellipse cx="-32" cy="6" rx="8" ry="4"/><ellipse cx="32" cy="6" rx="8" ry="4"/></g>
+</g></defs>
+<ellipse cx="200" cy="201" rx="162" ry="11" fill="#e0f8fa"/>
+<!-- 妙妙屋与爱心聊天窗 -->
+<g stroke="#554844" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5">
+<path fill="#fff4df" d="M73 54L200-32 327 54V179Q327 197 309 197H91Q73 197 73 179Z"/>
+<path fill="#ffe4b9" stroke="none" d="M75 59L200-23 325 59V73L200-8 75 73Z"/>
+<path fill="#ffcb83" d="M265 13V-22H296V32Z"/><rect x="260" y="-29" width="41" height="12" rx="4" fill="#ffdfb0"/>
+<path fill="#22ccee" d="M47 47L189-46Q200-53 211-46L353 47Q365 56 358 66Q351 76 340 69L200-22 60 69Q49 76 42 66Q35 56 47 47Z"/>
+<path stroke="#9bf3ff" stroke-width="5" d="M56 50L191-38Q200-44 209-38L241-17"/>
+</g>
+<g fill="#22ccee"><use href="#star" x="38" y="107"/><use href="#star" x="366" y="131"/><circle cx="96" cy="-12" r="3"/><circle cx="354" cy="92" r="3.5"/></g>
+<g fill="#ffc357"><use href="#star" transform="translate(338 7) scale(1.25)"/><use href="#star" x="52" y="143"/><use href="#star" x="69" y="5"/></g>
+<g transform="translate(200 39) scale(.88)">
+<path fill="#22ccee" stroke="#554844" stroke-width="3.5" d="M-34 0C-34-37 34-37 34 0Q34 19 10 26L1 36Q-2 38-3 27C-21 27-34 16-34 0"/>
+<path fill="white" d="M0 13C-28-3-9-18 0-8C9-18 28-3 0 13"/></g>
+<g stroke="#554844" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5">
+<path fill="#efb56f" d="M94 196V125Q94 79 141 79H259Q306 79 306 125V196Z"/>
+<path fill="#966450" d="M105 196V126Q105 90 142 90H258Q295 90 295 126V196Z"/>
+<rect x="82" y="185" width="236" height="16" rx="8" fill="#ffcf8c"/>
+<g transform="translate(150 144) rotate(10) scale(.88)">
+<path fill="#fff" d="M-57-13Q-58-60-50-61Q-44-66-24-43Q0-50 22-43Q47-66 52-60Q58-57 57-14C82 25 49 53 0 53C-52 53-80 23-57-13Z"/>
+<path stroke="none" fill="#ffb8aa" d="M-49-26l2-23 13 13Zm96 0 1-23-14 13Z"/>
+<use href="#smile" y="5"/><path stroke-width="2.5" d="M-49 6l-20-2m21 10-18 4"/></g>
+<g transform="translate(249 144) rotate(-10) scale(.88)">
+<path fill="#ffcb83" d="M-54-15Q-57-56-50-59Q-44-63-21-42Q-2-47 20-42Q44-63 50-58Q56-55 54-15C80 27 45 51 0 51C-51 51-79 24-54-15Z"/>
+<path stroke="none" fill="#f6a079" d="M-46-27l-1-20 14 12Zm92 0v-20L33-35Z"/>
+<path stroke="#e99a50" stroke-width="7" d="M-14-39l2 10M0-40v15m14-14-2 10"/>
+<path stroke="none" fill="#fff7e6" d="M-42 35C-26 34-14-6 0-6S23 33 42 35Q8 62-42 35"/>
+<use href="#smile" y="5"/><path stroke-width="2.5" d="M46 6l20-2m-20 10 18 4"/></g>
+<g transform="translate(22 16) scale(.91)">
+<path fill="white" d="M102 198c-5-20 31-24 33-3q1 8-15 8t-18-5Zm53 0c-5-20 32-24 34-3q1 8-15 8t-19-5Zm49 0c-5-20 31-24 33-3q1 8-15 8t-18-5Zm52 0c-5-20 31-24 33-3q1 8-15 8t-18-5Z"/>
+<path stroke-width="2" d="M113 201v-5m9 6v-5m44 4v-5m9 6v-5m40 4v-5m9 6v-5m43 4v-5m9 6v-5"/>
+</g>
+</g></svg>
+<div class="panel">
+<h1 id="welcome">欢迎来到聊天妙妙屋</h1>
+<p>一间属于我们的聊天小屋</p>
+<button type="button" onclick="redirectTo('https://chat.070676.xyz/#/login')">登录</button>
+<div class="qr">
+  <div class="qr-card" role="img" aria-label="聊天妙妙屋二维码，可用手机扫码打开">
+    <div id="qr-code"></div>
+  </div>
+  <span class="qr-cap">手机扫码打开</span>
+</div>
+</div>
+</section></main>
+<script>
+(function () {
+  var SRCS = [
+    'https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js',
+    'https://unpkg.com/qrcodejs@1.0.0/qrcode.min.js'
+  ];
+  function draw() {
+    var box = document.getElementById('qr-code');
+    if (!window.QRCode || !box) return false;
+    box.innerHTML = '';
+    try {
+      new QRCode(box, {
+        text: window.location.origin,
+        width: 132,
+        height: 132,
+        colorDark: '#111827',
+        colorLight: '#ffffff',
+        correctLevel: QRCode.CorrectLevel.M
+      });
+      return true;
+    } catch (err) {
+      return false;
+    }
+  }
+  function fail() {
+    var box = document.getElementById('qr-code');
+    if (box) box.innerHTML = '<span class="qr-fail">二维码暂不可用<br>请点击登录进入</span>';
+  }
+  function load(i) {
+    if (i >= SRCS.length) { fail(); return; }
+    var s = document.createElement('script');
+    s.src = SRCS[i];
+    s.onload = function () { if (!draw()) load(i + 1); };
+    s.onerror = function () { load(i + 1); };
+    document.head.appendChild(s);
+  }
+  load(0);
+})();
+</script>
+</body></html>
