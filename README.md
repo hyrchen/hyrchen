@@ -22,6 +22,9 @@
 ### 🚧 正在开发
 
 <p align="center">
+  <a href="https://github.com/hyrchen/Seplex">
+    <img src="https://raw.githubusercontent.com/hyrchen/hyrchen/output/pin-Seplex.svg" alt="Seplex" width="49%" />
+  </a>
   <a href="https://github.com/hyrchen/jnu-cli">
     <img src="https://raw.githubusercontent.com/hyrchen/hyrchen/output/pin-jnu-cli.svg" alt="jnu-cli" width="49%" />
   </a>
@@ -41,8 +44,5 @@
   </a>
   <a href="https://github.com/hyrchen/VPSMeoW">
     <img src="https://raw.githubusercontent.com/hyrchen/hyrchen/output/pin-VPSMeoW.svg" alt="VPSMeoW" width="49%" />
-  </a>
-  <a href="https://github.com/hyrchen/dicevote">
-    <img src="https://raw.githubusercontent.com/hyrchen/hyrchen/output/pin-dicevote.svg" alt="dicevote" width="49%" />
   </a>
 </p>
