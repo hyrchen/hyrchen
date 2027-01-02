@@ -45,6 +45,15 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
+      - name: Generate pin card (Seplex)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=hyrchen&repo=Seplex&show=issues_authored,issues_commented
+          path: dist/pin-Seplex.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+      
       - name: Generate pin card (jnu-cli)
         uses: stats-organization/github-readme-stats-action@v2
         with:
@@ -87,15 +96,6 @@ jobs:
           card: pin
           options: username=hyrchen&repo=VPSMeoW&show=issues_authored,issues_commented
           path: dist/pin-VPSMeoW.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
-      - name: Generate pin card (dicevote)
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=hyrchen&repo=dicevote&show=issues_authored,issues_commented
-          path: dist/pin-dicevote.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
